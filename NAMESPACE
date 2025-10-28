@@ -1,0 +1,7 @@
+exportPattern("^[[:alpha:]]+")
+importFrom("forecast", "thetaf")
+importFrom("TSSVM", "ARSVM")
+importFrom("forecast", "forecast")
+importFrom("tseries", "terasvirta.test")
+importFrom("stats", "as.ts", "fitted")
+importFrom("utils", "tail")
